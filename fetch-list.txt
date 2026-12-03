@@ -1,1 +1,2 @@
-anim_text.png https://export-download.canva.com/C_ZzM/DAHcrKC_ZzM/-1/0/0001-350678980692847317.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261203%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261203T081400Z&X-Amz-Expires=20825&X-Amz-Signature=9188e161ccc72ea095b73c37a7bbf946cd252f82b26d26fc5648f8e10b1c5b66&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Thu%2C%2003%20Dec%202026%2014%3A01%3A05%20GMT
+ref_thu_aug.mp4 https://drive.usercontent.google.com/download?id=1ONMN05Xbyj0YrTbisodbOCoK_njZK1VO&export=download&confirm=t
+ref_thu_sep.mp4 https://drive.usercontent.google.com/download?id=1S9_8ZwM33B4I7Zhlv7NOC3jBYHvs4MTJ&export=download&confirm=t
