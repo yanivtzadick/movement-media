@@ -1,2 +1,1 @@
-midbar_reel_ig.mp4 https://static.metricool.com/planner/202610/7163517-file-9883982235380013456.mp4
-midbar_reel_fb.mp4 https://static.metricool.com/planner/202610/7163517-file-14087944860704020878.mp4
+cv_p1_story.jpg https://export-download.canva.com/JqvYo/DAHcqFJqvYo/-1/0/0001-419358856699085991.jpg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIAQYCGKMUH7IWBH45X%2F20261202%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20261202T222241Z&X-Amz-Expires=41877&X-Amz-Signature=f3e7a97b412edda605f38dcd30fa44f1b7d466b8bac94fb715b01fdf1cf9e815&X-Amz-SignedHeaders=host%3Bx-amz-expected-bucket-owner&response-expires=Thu%2C%2003%20Dec%202026%2010%3A00%3A38%20GMT
